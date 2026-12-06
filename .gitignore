@@ -33,3 +33,10 @@ x86/
 # Operating system files
 .DS_Store
 Thumbs.db
+
+
+# Visual Studio cache
+*.cache
+
+# Temporary backup files
+*.bak
