@@ -1,0 +1,35 @@
+
+# Visual Studio folders
+.vs/
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio user settings
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Build output
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+[Aa]rtifacts/
+
+# Compiled files
+*.exe
+*.dll
+*.pdb
+
+# Temporary files
+*.tmp
+*.log
+
+# Local database files
+*.mdf
+*.ldf
+
+# Operating system files
+.DS_Store
+Thumbs.db
