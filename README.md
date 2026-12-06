@@ -55,5 +55,13 @@ The application automatically inserts the sample administrator account and sampl
 
 Use the demo administrator credentials configured in `Database.cs`.
 
+## Administrator Setup
+
+Before running the application, configure the
+administrator email and password in Database.cs.
+
+Also update the SQL Server connection string in
+Program.cs and Database.cs to match your local setup.
+
 ## Developer
 Jeet Patel
